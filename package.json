@@ -1,0 +1,16 @@
+{
+  "name": "npm_renovate",
+  "version": "1.0.0",
+  "description": "Sample npm app with intentionally outdated dependencies for Renovate",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "lodash": "4.17.15"
+  },
+  "devDependencies": {
+    "jest": "27.0.6"
+  }
+}
